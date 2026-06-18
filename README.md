@@ -1,19 +1,26 @@
-# 🎈 Blank app template
+# 🧭 宏观流动性作战地图
 
-A simple Streamlit app template for you to modify!
+一个 Streamlit 交互式研究看板，用于梳理「宏观流动性 → 行业轮动 → 交易执行」的多层决策框架。
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## 功能
 
-### How to run it on your own machine
+- 华尔街流动性评分模型（100分）交互式滑杆
+- 全球货币体系、总流动性、领先指标与经济周期分层展示
+- 行业轮动、美股 ETF 地图、买点/卖点系统与监控节奏
+- 研究用途风险提示
 
-1. Install the requirements
+> 本项目仅用于研究和教育，不构成投资建议。
 
+## 本地运行
+
+1. 安装依赖
+
+   ```bash
+   pip install -r requirements.txt
    ```
-   $ pip install -r requirements.txt
-   ```
 
-2. Run the app
+2. 启动应用
 
-   ```
-   $ streamlit run streamlit_app.py
+   ```bash
+   streamlit run streamlit_app.py
    ```
